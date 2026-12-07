@@ -1,0 +1,37 @@
+
+
+
+{
+  "company_name": "OLECHOWSKI PODŁOGI",
+  "city": "Lubin, polkowice, zielona góra, nowa só, żagań, żary . okolice tych miejscowości",
+  "audience": "właściciele domów i mieszkań z województwa lubuskiego i dolnośląskiego, którzy chcą odnowić drewnianą podłogę lub schody albo planują ułożenie parkietu lub desek",
+  "tone": "fachowy, prosty, spokojny i pomocny, z praktycznymi wskazówkami doświadczonego parkieciarza",
+  "services": [
+    "cyklinowanie i renowacja parkietów oraz podłóg drewnianych",
+    "renowacja drewnianych schodów lakierowanych, olejowanych i malowanych",
+    "układanie parkietów tradycyjnych, w tym jodełki klasycznej i francuskiej",
+    "montaż desek litych i warstwowych",
+    "doradztwo w doborze drewnianej podłogi i sposobu jej wykończenia"
+  ],
+  "customer_questions": [
+    "Ile kosztuje cyklinowanie parkietu i od czego zależy wycena?",
+    "Czy mój stary parkiet nadaje się jeszcze do renowacji?",
+    "Czy deskę warstwową można cyklinować?",
+    "Czy da się usunąć głębokie rysy, plamy i przebarwienia z drewnianej podłogi?",
+    "Czy przed cyklinowaniem trzeba wynieść wszystkie meble i ile pyłu powstaje podczas pracy?",
+    "Ile trwa renowacja podłogi i kiedy można po niej chodzić oraz wstawić meble?",
+    "Co wybrać po cyklinowaniu — lakier, olej czy olejowosk?",
+    "Czy można rozjaśnić lub zmienić kolor starego parkietu?",
+    "Czy da się odnowić drewniane schody pokryte farbą lub starym lakierem?",
+    "Czy podczas renowacji schodów można korzystać z piętra?",
+    "Jaka jest różnica między deską litą a warstwową i którą wybrać na ogrzewanie podłogowe?",
+    "Czym różni się jodełka klasyczna od francuskiej i co wpływa na koszt ich ułożenia?"
+  ],
+  "news_queries": [
+    "renowacja parkietu i podłóg drewnianych cyklinowanie lakiery oleje olejowoski nowości",
+    "renowacja drewnianych schodów usuwanie starej farby i lakieru technologie",
+    "parkiet jodełka francuska deski warstwowe ogrzewanie podłogowe nowości branża parkieciarska Polska"
+  ],
+  "cta": "Wyślij nam zdjęcia podłogi lub schodów i podaj miejscowość. Jeśli planujesz ułożenie nowej podłogi, podaj też przybliżony metraż. Pomożemy dobrać rozwiązanie i powiemy, czego potrzebujemy do wyceny.",
+  "groq_model": "openai/gpt-oss-120b"
+}
